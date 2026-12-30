@@ -1,0 +1,12 @@
+# AI Cutroom
+
+> Guides, comparisons and research on AI video production.
+
+## Publications
+
+- [AI Cutroom](https://hysune.github.io/ai-cutroom/)
+- [Article directory](https://hysune.github.io/ai-cutroom/llms.txt)
+- [All articles](https://hysune.github.io/ai-cutroom/llms-full.txt)
+- [About and methodology](https://hysune.github.io/ai-cutroom/about.html)
+- [RSS](https://hysune.github.io/ai-cutroom/feed.xml)
+- [Sitemap](https://hysune.github.io/ai-cutroom/sitemap.xml)
